@@ -187,18 +187,18 @@
   },
   "metadata": {
     "files": [
-      "src/main/java/net/mcreator/thedragonspath/network/MenuStateUpdateMessage.java",
       "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModScreens.java",
       "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModMenus.java",
+      "src/main/java/net/mcreator/thedragonspath/network/MenuStateUpdateMessage.java",
       "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModItems.java",
-      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModEntities.java",
       "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModEntityRenderers.java",
-      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModTabs.java",
-      "src/main/resources/META-INF/neoforge.mods.toml",
-      "src/main/java/net/mcreator/thedragonspath/TheDragonsPathMod.java",
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModEntities.java",
       "src/main/java/net/mcreator/thedragonspath/network/TheDragonsPathModVariables.java",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModModels.java"
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModModels.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/thedragonspath/TheDragonsPathMod.java",
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModTabs.java"
     ]
   },
   "foldersRoot": {
@@ -213,7 +213,7 @@
         "children": []
       },
       {
-        "name": "weapons and armor",
+        "name": "Weapons and Armor",
         "children": []
       },
       {
