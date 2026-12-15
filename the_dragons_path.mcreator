@@ -1,0 +1,174 @@
+{
+  "mod_elements": [
+    {
+      "name": "RaceSelectionGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "race_selection_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/client/gui/RaceSelectionGUIScreen.java",
+          "src/main/java/net/mcreator/thedragonspath/world/inventory/RaceSelectionGUIMenu.java"
+        ]
+      },
+      "path": "~/Abilitys"
+    },
+    {
+      "name": "TaurukKaproSelectionProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tauruk_kapro_selection_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/TaurukKaproSelectionProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Abilitys"
+    },
+    {
+      "name": "FantumSelectionProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fantum_selection_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/FantumSelectionProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Abilitys"
+    },
+    {
+      "name": "FelidaeSelectionProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "felidae_selection_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/FelidaeSelectionProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Abilitys"
+    },
+    {
+      "name": "Evasionperk",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "evasionperk",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/EvasionperkProcedure.java"
+        ]
+      },
+      "path": "~/Abilitys"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "selected_race",
+      "type": "string",
+      "scope": "player_persistent",
+      "value": "\"\""
+    },
+    {
+      "name": "Strenth",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "Magic_power",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    },
+    {
+      "name": "Evasion_perk",
+      "type": "number",
+      "scope": "player_persistent",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/thedragonspath/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModScreens.java",
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModMenus.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/thedragonspath/TheDragonsPathMod.java",
+      "src/main/java/net/mcreator/thedragonspath/network/TheDragonsPathModVariables.java",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Abilitys",
+        "children": []
+      },
+      {
+        "name": "Creatures",
+        "children": []
+      },
+      {
+        "name": "weapons and armor",
+        "children": []
+      },
+      {
+        "name": "items",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "the_dragons_path",
+    "modName": "The dragons path",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-26.1.2",
+    "modElementsPackage": "net.mcreator.thedragonspath"
+  },
+  "mcreatorVersion": 202600233518
+}

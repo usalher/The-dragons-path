@@ -1,0 +1,98 @@
+{
+  "_fv": 89,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 0,
+    "height": 0,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": true,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "image",
+        "data": {
+          "image": "fondo_eleccion_de_raza.png",
+          "use1Xscale": false,
+          "x": 1,
+          "y": 0,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_drakonido",
+          "image": "drakonido.png",
+          "hoveredImage": "",
+          "x": 94,
+          "y": 49,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_fatum",
+          "image": "fatum.png",
+          "hoveredImage": "",
+          "x": 94,
+          "y": 132,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_felidae",
+          "image": "felidae.png",
+          "hoveredImage": "",
+          "x": 266,
+          "y": 50,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_humano",
+          "image": "humano.png",
+          "hoveredImage": "",
+          "x": 266,
+          "y": 132,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_scarlatum",
+          "image": "scarlatum.png",
+          "hoveredImage": "",
+          "x": 182,
+          "y": 50,
+          "locked": false
+        }
+      },
+      {
+        "type": "imagebutton",
+        "data": {
+          "name": "imagebutton_tauruk_kapro",
+          "image": "tauruk_kapro.png",
+          "hoveredImage": "",
+          "x": 181,
+          "y": 132,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}
