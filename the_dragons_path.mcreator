@@ -9,6 +9,7 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/thedragonspath/client/gui/RaceSelectionGUIScreen.java",
+          "src/main/java/net/mcreator/thedragonspath/network/RaceSelectionGUIButtonMessage.java",
           "src/main/java/net/mcreator/thedragonspath/world/inventory/RaceSelectionGUIMenu.java"
         ]
       },
@@ -89,6 +90,41 @@
         ]
       },
       "path": "~/Abilitys"
+    },
+    {
+      "name": "ProcedureOpenRaceGUI",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "procedure_open_race_gui",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/ProcedureOpenRaceGUIProcedure.java"
+        ]
+      },
+      "path": "~/Abilitys"
     }
   ],
   "variable_elements": [
@@ -115,6 +151,12 @@
       "type": "number",
       "scope": "player_persistent",
       "value": "0"
+    },
+    {
+      "name": "has_chosen_race",
+      "type": "logic",
+      "scope": "player_persistent",
+      "value": "false"
     }
   ],
   "sound_elements": [],

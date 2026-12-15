@@ -1,5 +1,7 @@
 package net.mcreator.thedragonspath.client.gui;
 
+import net.neoforged.neoforge.client.network.ClientPacketDistributor;
+
 import net.minecraft.world.level.Level;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.player.Inventory;
@@ -13,6 +15,7 @@ import net.minecraft.client.gui.components.ImageButton;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 
 import net.mcreator.thedragonspath.world.inventory.RaceSelectionGUIMenu;
+import net.mcreator.thedragonspath.network.RaceSelectionGUIButtonMessage;
 import net.mcreator.thedragonspath.init.TheDragonsPathModScreens;
 
 import com.mojang.blaze3d.platform.InputConstants;
@@ -85,6 +88,12 @@ public class RaceSelectionGUIScreen extends AbstractContainerScreen<RaceSelectio
 		};
 		this.addRenderableWidget(imagebutton_drakonido);
 		imagebutton_fatum = new ImageButton(this.leftPos + -120, this.topPos + 12, 64, 64, new WidgetSprites(Identifier.parse("the_dragons_path:textures/screens/fatum.png"), Identifier.parse("the_dragons_path:textures/screens/fatum.png")), e -> {
+			int x = RaceSelectionGUIScreen.this.x;
+			int y = RaceSelectionGUIScreen.this.y;
+			if (true) {
+				ClientPacketDistributor.sendToServer(new RaceSelectionGUIButtonMessage(1, x, y, z));
+				RaceSelectionGUIButtonMessage.handleButtonAction(entity, 1, x, y, z);
+			}
 		}) {
 			@Override
 			public void extractContents(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTicks) {
@@ -94,6 +103,12 @@ public class RaceSelectionGUIScreen extends AbstractContainerScreen<RaceSelectio
 		this.addRenderableWidget(imagebutton_fatum);
 		imagebutton_felidae = new ImageButton(this.leftPos + 52, this.topPos + -70, 64, 64, new WidgetSprites(Identifier.parse("the_dragons_path:textures/screens/felidae.png"), Identifier.parse("the_dragons_path:textures/screens/felidae.png")),
 				e -> {
+					int x = RaceSelectionGUIScreen.this.x;
+					int y = RaceSelectionGUIScreen.this.y;
+					if (true) {
+						ClientPacketDistributor.sendToServer(new RaceSelectionGUIButtonMessage(2, x, y, z));
+						RaceSelectionGUIButtonMessage.handleButtonAction(entity, 2, x, y, z);
+					}
 				}) {
 			@Override
 			public void extractContents(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTicks) {
@@ -120,6 +135,12 @@ public class RaceSelectionGUIScreen extends AbstractContainerScreen<RaceSelectio
 		this.addRenderableWidget(imagebutton_scarlatum);
 		imagebutton_tauruk_kapro = new ImageButton(this.leftPos + -33, this.topPos + 12, 64, 64,
 				new WidgetSprites(Identifier.parse("the_dragons_path:textures/screens/tauruk_kapro.png"), Identifier.parse("the_dragons_path:textures/screens/tauruk_kapro.png")), e -> {
+					int x = RaceSelectionGUIScreen.this.x;
+					int y = RaceSelectionGUIScreen.this.y;
+					if (true) {
+						ClientPacketDistributor.sendToServer(new RaceSelectionGUIButtonMessage(5, x, y, z));
+						RaceSelectionGUIButtonMessage.handleButtonAction(entity, 5, x, y, z);
+					}
 				}) {
 			@Override
 			public void extractContents(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTicks) {

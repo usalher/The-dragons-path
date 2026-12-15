@@ -37,6 +37,7 @@
           "name": "imagebutton_fatum",
           "image": "fatum.png",
           "hoveredImage": "",
+          "onClick": "FantumSelectionProcedure",
           "x": 94,
           "y": 132,
           "locked": false
@@ -48,6 +49,7 @@
           "name": "imagebutton_felidae",
           "image": "felidae.png",
           "hoveredImage": "",
+          "onClick": "FelidaeSelectionProcedure",
           "x": 266,
           "y": 50,
           "locked": false
@@ -81,6 +83,7 @@
           "name": "imagebutton_tauruk_kapro",
           "image": "tauruk_kapro.png",
           "hoveredImage": "",
+          "onClick": "TaurukKaproSelectionProcedure",
           "x": 181,
           "y": 132,
           "locked": false

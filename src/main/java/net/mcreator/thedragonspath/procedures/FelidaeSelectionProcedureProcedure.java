@@ -13,6 +13,7 @@ public class FelidaeSelectionProcedureProcedure {
 		{
 			TheDragonsPathModVariables.PlayerVariables _vars = entity.getData(TheDragonsPathModVariables.PLAYER_VARIABLES);
 			_vars.selected_race = "Felidae";
+			_vars.has_chosen_race = true;
 			_vars.markSyncDirty();
 		}
 		if (entity instanceof LivingEntity _livingEntity0 && _livingEntity0.getAttributes().hasAttribute(Attributes.MAX_HEALTH))

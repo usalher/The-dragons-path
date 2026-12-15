@@ -73,6 +73,7 @@ public class TheDragonsPathModVariables {
 		clone.Strenth = original.Strenth;
 		clone.Magic_power = original.Magic_power;
 		clone.Evasion_perk = original.Evasion_perk;
+		clone.has_chosen_race = original.has_chosen_race;
 		if (!event.isWasDeath()) {
 		}
 		event.getEntity().setData(PLAYER_VARIABLES, clone);
@@ -84,6 +85,7 @@ public class TheDragonsPathModVariables {
 		public double Strenth = 0;
 		public double Magic_power = 0;
 		public double Evasion_perk = 0;
+		public boolean has_chosen_race = false;
 
 		@Override
 		public void serialize(ValueOutput output) {
@@ -91,6 +93,7 @@ public class TheDragonsPathModVariables {
 			output.putDouble("Strenth", Strenth);
 			output.putDouble("Magic_power", Magic_power);
 			output.putDouble("Evasion_perk", Evasion_perk);
+			output.putBoolean("has_chosen_race", has_chosen_race);
 		}
 
 		@Override
@@ -99,6 +102,7 @@ public class TheDragonsPathModVariables {
 			Strenth = input.getDoubleOr("Strenth", 0);
 			Magic_power = input.getDoubleOr("Magic_power", 0);
 			Evasion_perk = input.getDoubleOr("Evasion_perk", 0);
+			has_chosen_race = input.getBooleanOr("has_chosen_race", false);
 		}
 
 		public void markSyncDirty() {
