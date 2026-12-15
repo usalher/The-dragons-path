@@ -125,6 +125,23 @@
         ]
       },
       "path": "~/Abilitys"
+    },
+    {
+      "name": "RedDragon",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_dragon",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_dragons_path/neoforge/biome_modifier/red_dragon_biome_modifier.json",
+          "src/main/resources/assets/the_dragons_path/models/item/red_dragon_spawn_egg.json",
+          "src/main/java/net/mcreator/thedragonspath/entity/RedDragonEntity.java",
+          "src/main/resources/assets/the_dragons_path/items/red_dragon_spawn_egg.json",
+          "src/main/java/net/mcreator/thedragonspath/client/renderer/RedDragonRenderer.java"
+        ]
+      },
+      "path": "~/Creatures"
     }
   ],
   "variable_elements": [
@@ -163,17 +180,25 @@
   "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "entity.the_dragons_path.red_dragon": "Red Dragon",
+      "item.the_dragons_path.red_dragon_spawn_egg": "Red Dragon Spawn Egg"
+    }
   },
   "metadata": {
     "files": [
       "src/main/java/net/mcreator/thedragonspath/network/MenuStateUpdateMessage.java",
       "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModScreens.java",
       "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModMenus.java",
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModItems.java",
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModEntities.java",
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModEntityRenderers.java",
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/thedragonspath/TheDragonsPathMod.java",
       "src/main/java/net/mcreator/thedragonspath/network/TheDragonsPathModVariables.java",
-      "src/main/resources/pack.mcmeta"
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/thedragonspath/init/TheDragonsPathModModels.java"
     ]
   },
   "foldersRoot": {

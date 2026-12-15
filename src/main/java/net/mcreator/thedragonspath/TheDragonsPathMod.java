@@ -21,7 +21,10 @@ import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
 import net.mcreator.thedragonspath.network.TheDragonsPathModVariables;
+import net.mcreator.thedragonspath.init.TheDragonsPathModTabs;
 import net.mcreator.thedragonspath.init.TheDragonsPathModMenus;
+import net.mcreator.thedragonspath.init.TheDragonsPathModItems;
+import net.mcreator.thedragonspath.init.TheDragonsPathModEntities;
 
 import javax.annotation.Nullable;
 
@@ -49,6 +52,9 @@ public class TheDragonsPathMod {
 		// End of user code block mod constructor
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
+		TheDragonsPathModItems.REGISTRY.register(modEventBus);
+		TheDragonsPathModEntities.REGISTRY.register(modEventBus);
+		TheDragonsPathModTabs.REGISTRY.register(modEventBus);
 		TheDragonsPathModVariables.ATTACHMENT_TYPES.register(modEventBus);
 		TheDragonsPathModMenus.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
