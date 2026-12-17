@@ -142,6 +142,124 @@
         ]
       },
       "path": "~/Creatures"
+    },
+    {
+      "name": "RedDragonPlaybackCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_dragon_playback_condition",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/RedDragonPlaybackConditionProcedure.java"
+        ]
+      },
+      "path": "~/Creatures"
+    },
+    {
+      "name": "RedDragonAnimationFlightCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_dragon_animation_flight_condition",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/RedDragonAnimationFlightConditionProcedure.java"
+        ]
+      },
+      "path": "~/Creatures"
+    },
+    {
+      "name": "RedDragonTakeOffCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_dragon_take_off_condition",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/RedDragonTakeOffConditionProcedure.java"
+        ]
+      },
+      "path": "~/Creatures"
+    },
+    {
+      "name": "RedDragonByteCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_dragon_byte_condition",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/RedDragonByteConditionProcedure.java"
+        ]
+      },
+      "path": "~/Creatures"
+    },
+    {
+      "name": "RedDragonFireBreathCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_dragon_fire_breath_condition",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/thedragonspath/procedures/RedDragonFireBreathConditionProcedure.java"
+        ]
+      },
+      "path": "~/Creatures"
     }
   ],
   "variable_elements": [

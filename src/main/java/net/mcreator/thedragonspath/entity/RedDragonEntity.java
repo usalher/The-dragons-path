@@ -8,12 +8,17 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.Explosion;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.projectile.arrow.Arrow;
 import net.minecraft.world.entity.projectile.arrow.AbstractArrow;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.monster.RangedAttackMob;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.entity.ai.navigation.PathNavigation;
 import net.minecraft.world.entity.ai.navigation.FlyingPathNavigation;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
+import net.minecraft.world.entity.ai.goal.RangedAttackGoal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
 import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.MeleeAttackGoal;
@@ -21,11 +26,7 @@ import net.minecraft.world.entity.ai.goal.FloatGoal;
 import net.minecraft.world.entity.ai.control.FlyingMoveControl;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
-import net.minecraft.world.entity.SpawnPlacementTypes;
-import net.minecraft.world.entity.Mob;
-import net.minecraft.world.entity.LivingEntity;
-import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.*;
 import net.minecraft.world.damagesource.DamageTypes;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.Difficulty;
@@ -36,12 +37,20 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.BlockPos;
 
+import net.mcreator.thedragonspath.procedures.RedDragonTakeOffConditionProcedure;
+import net.mcreator.thedragonspath.procedures.RedDragonByteConditionProcedure;
+import net.mcreator.thedragonspath.procedures.RedDragonAnimationFlightConditionProcedure;
 import net.mcreator.thedragonspath.init.TheDragonsPathModEntities;
 
-public class RedDragonEntity extends Monster {
+public class RedDragonEntity extends Monster implements RangedAttackMob {
+	public final AnimationState animationState0 = new AnimationState();
+	public final AnimationState animationState3 = new AnimationState();
+	public final AnimationState animationState4 = new AnimationState();
+	public final AnimationState animationState5 = new AnimationState();
+
 	public RedDragonEntity(EntityType<RedDragonEntity> type, Level world) {
 		super(type, world);
-		xpReward = 0;
+		xpReward = 30;
 		setNoAi(false);
 		setPersistenceRequired();
 		this.moveControl = new FlyingMoveControl(this, 10, true);
@@ -75,6 +84,12 @@ public class RedDragonEntity extends Monster {
 		this.targetSelector.addGoal(4, new HurtByTargetGoal(this));
 		this.goalSelector.addGoal(5, new RandomLookAroundGoal(this));
 		this.goalSelector.addGoal(6, new FloatGoal(this));
+		this.goalSelector.addGoal(1, new RangedAttackGoal(this, 1.25, 20, 10f) {
+			@Override
+			public boolean canContinueToUse() {
+				return this.canUse();
+			}
+		});
 	}
 
 	@Override
@@ -127,6 +142,27 @@ public class RedDragonEntity extends Monster {
 	@Override
 	public boolean ignoreExplosion(Explosion explosion) {
 		return true;
+	}
+
+	@Override
+	public void tick() {
+		super.tick();
+		if (this.level().isClientSide()) {
+			this.animationState0.animateWhen(true, this.tickCount);
+			this.animationState3.animateWhen(RedDragonAnimationFlightConditionProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ()), this.tickCount);
+			this.animationState4.animateWhen(RedDragonTakeOffConditionProcedure.execute(this.level(), this.getX(), this.getY(), this.getZ()), this.tickCount);
+			this.animationState5.animateWhen(RedDragonByteConditionProcedure.execute(this), this.tickCount);
+		}
+	}
+
+	@Override
+	public void performRangedAttack(LivingEntity target, float flval) {
+		Arrow entityarrow = new Arrow(this.level(), this, new ItemStack(Items.ARROW), null);
+		double d0 = target.getY() + target.getEyeHeight() - 1.1;
+		double d1 = target.getX() - this.getX();
+		double d3 = target.getZ() - this.getZ();
+		entityarrow.shoot(d1, d0 - entityarrow.getY() + Math.sqrt(d1 * d1 + d3 * d3) * 0.2F, d3, 1.6F, 12.0F);
+		this.level().addFreshEntity(entityarrow);
 	}
 
 	@Override

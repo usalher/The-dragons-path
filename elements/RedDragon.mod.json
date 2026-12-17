@@ -22,7 +22,48 @@
       "fixedValue": 1.0
     },
     "modelLayers": [],
-    "animations": [],
+    "animations": [
+      {
+        "animation": "CUSTOM:DragonRojoAnimation.idle",
+        "speed": 1.0,
+        "walking": false,
+        "amplitude": 1.0
+      },
+      {
+        "animation": "CUSTOM:DragonRojoAnimation.walk",
+        "speed": 1.0,
+        "walking": true,
+        "amplitude": 1.0
+      },
+      {
+        "animation": "CUSTOM:DragonRojoAnimation.run",
+        "speed": 1.0,
+        "condition": "RedDragonPlaybackCondition",
+        "walking": true,
+        "amplitude": 1.0
+      },
+      {
+        "animation": "CUSTOM:DragonRojoAnimation.vuelo",
+        "speed": 1.0,
+        "condition": "RedDragonAnimationFlightCondition",
+        "walking": false,
+        "amplitude": 1.0
+      },
+      {
+        "animation": "CUSTOM:DragonRojoAnimation.despegar",
+        "speed": 1.0,
+        "condition": "RedDragonTakeOffCondition",
+        "walking": false,
+        "amplitude": 1.0
+      },
+      {
+        "animation": "CUSTOM:DragonRojoAnimation.morder",
+        "speed": 1.0,
+        "condition": "RedDragonByteCondition",
+        "walking": false,
+        "amplitude": 1.0
+      }
+    ],
     "modelWidth": 0.6,
     "modelHeight": 1.8,
     "modelShadowSize": 0.5,
@@ -60,7 +101,7 @@
     "trackingRange": 64,
     "followRange": 32,
     "health": 100,
-    "xpAmount": 0,
+    "xpAmount": 30,
     "waterMob": false,
     "breatheUnderwater": {
       "fixedValue": false
@@ -101,7 +142,7 @@
     "breedable": false,
     "tameable": false,
     "breedTriggerItems": [],
-    "ranged": false,
+    "ranged": true,
     "rangedAttackItem": "",
     "rangedItemType": "Default item",
     "rangedAttackInterval": 20,
