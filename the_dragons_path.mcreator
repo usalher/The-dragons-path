@@ -8,9 +8,9 @@
       "registry_name": "race_selection_gui",
       "metadata": {
         "files": [
+          "src/main/java/net/mcreator/thedragonspath/world/inventory/RaceSelectionGUIMenu.java",
           "src/main/java/net/mcreator/thedragonspath/client/gui/RaceSelectionGUIScreen.java",
-          "src/main/java/net/mcreator/thedragonspath/network/RaceSelectionGUIButtonMessage.java",
-          "src/main/java/net/mcreator/thedragonspath/world/inventory/RaceSelectionGUIMenu.java"
+          "src/main/java/net/mcreator/thedragonspath/network/RaceSelectionGUIButtonMessage.java"
         ]
       },
       "path": "~/Abilitys"
