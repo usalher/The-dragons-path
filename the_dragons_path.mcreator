@@ -135,10 +135,10 @@
       "metadata": {
         "files": [
           "src/main/resources/data/the_dragons_path/neoforge/biome_modifier/red_dragon_biome_modifier.json",
-          "src/main/resources/assets/the_dragons_path/models/item/red_dragon_spawn_egg.json",
           "src/main/java/net/mcreator/thedragonspath/entity/RedDragonEntity.java",
-          "src/main/resources/assets/the_dragons_path/items/red_dragon_spawn_egg.json",
-          "src/main/java/net/mcreator/thedragonspath/client/renderer/RedDragonRenderer.java"
+          "src/main/resources/assets/the_dragons_path/models/item/red_dragon_spawn_egg.json",
+          "src/main/java/net/mcreator/thedragonspath/client/renderer/RedDragonRenderer.java",
+          "src/main/resources/assets/the_dragons_path/items/red_dragon_spawn_egg.json"
         ]
       },
       "path": "~/Creatures"
