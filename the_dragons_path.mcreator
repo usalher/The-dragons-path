@@ -331,11 +331,11 @@
         "children": []
       },
       {
-        "name": "Weapons and Armor",
+        "name": "Weapons-Armors",
         "children": []
       },
       {
-        "name": "items",
+        "name": "Items",
         "children": []
       }
     ]
